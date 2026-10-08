@@ -12,11 +12,9 @@ Describe an Eloquent model once, and let an LLM write realistic seed data for it
 ## Installation
 
 ```bash
-composer require vendor/ai-seeder
+composer require betanow/laravel-ai-seeder
 php artisan vendor:publish --tag=ai-seeder-config
 ```
-
-(`vendor/ai-seeder` is the placeholder package name from `composer.json`.)
 
 ## Configure a driver
 
